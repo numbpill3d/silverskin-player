@@ -19,7 +19,7 @@ ON THE DESKTOP
 IN THE PANEL
   • A slim black pill with a play/pause disc and the scrolling "Title • Artist". Click the pill to open the full player.
 
-The tooltip shows the track and artist. Inside the system tray it steps aside when nothing is playing.
+The tooltip shows the track and artist.
 
 Uses Plasma's own media-player backend (the same one as the built-in Media Player widget), so no extra packages are needed.
 
