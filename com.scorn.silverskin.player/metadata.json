@@ -1,0 +1,15 @@
+{
+    "KPackageStructure": "Plasma/Applet",
+    "KPlugin": {
+        "Authors": [{ "Name": "splicer scorn (voidrane)" }],
+        "Category": "Multimedia",
+        "Description": "A tiny skin-window media player for whatever is playing: black display, scrolling title, seek bar and round transport knobs.",
+        "Icon": "multimedia-player",
+        "Id": "com.scorn.silverskin.player",
+        "License": "GPL-3.0-or-later",
+        "Name": "Silverskin Player",
+        "Version": "1.0",
+        "Website": "https://github.com/numbpill3d/silverskin-player"
+    },
+    "X-Plasma-API-Minimum-Version": "6.0"
+}
