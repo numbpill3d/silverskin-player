@@ -58,6 +58,10 @@ Every part is its own upload, so you can take the whole look or just the pieces 
   • Boot splash ......... https://github.com/numbpill3d/silverskin-plymouth
 Everything, plus matching vim, btop, Halloy and Spotify (spicetify) skins and the build scripts: https://github.com/numbpill3d/silverskin
 
+## Changelog
+
+- 1.0: first release.
+
 ## License
 
 GPL-3.0-or-later. Made by splicer scorn (voidrane).
